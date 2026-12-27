@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="650" viewBox="0 0 1180 650" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Proposed: bounded compliance claims</title>
+  <desc id="description">No platform FIPS, STIG or other formal claim is created by this document. Scans, SBOMs and provenance answer different questions from runtime control assessment or formal validation. New retention, remediation and review deadlines remain Proposed: TBD.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#64748b" />
+    </marker>
+  </defs>
+  <rect width="1180" height="650" fill="white" />
+  <text x="30" y="42" font-size="24" font-weight="700" fill="#0f172a">Proposed: bounded compliance claims</text>
+  <text x="30" y="72" font-size="14" fill="#475569">No platform FIPS, STIG or other formal claim is created by this document.</text>
+  <rect x="30" y="115" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#eef2ff" />
+  <text x="200" y="147" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Design or requirement</text>
+  <text x="200" y="175" text-anchor="middle" font-size="13" fill="#334155">Clearly label target / Proposed</text>
+  <text x="200" y="198" text-anchor="middle" font-size="13" fill="#334155">Do not describe intent as evidence</text>
+  <line x1="375" y1="193" x2="413" y2="193" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="420" y="115" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#ecfeff" />
+  <text x="590" y="147" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Exact implementation</text>
+  <text x="590" y="175" text-anchor="middle" font-size="13" fill="#334155">Immutable bytes and configuration</text>
+  <text x="590" y="198" text-anchor="middle" font-size="13" fill="#334155">Known host and operating boundary</text>
+  <line x1="765" y1="193" x2="803" y2="193" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="810" y="115" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#f0fdf4" />
+  <text x="980" y="147" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Applicable assessment</text>
+  <text x="980" y="175" text-anchor="middle" font-size="13" fill="#334155">Positive and negative controls</text>
+  <text x="980" y="198" text-anchor="middle" font-size="13" fill="#334155">Artifacts, limitations and findings</text>
+  <rect x="30" y="330" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#eef2ff" />
+  <text x="200" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Claim register</text>
+  <text x="200" y="390" text-anchor="middle" font-size="13" fill="#334155">Exact wording, scope and owner</text>
+  <text x="200" y="413" text-anchor="middle" font-size="13" fill="#334155">Evidence links and renewal triggers</text>
+  <line x1="375" y1="408" x2="413" y2="408" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="420" y="330" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#ecfeff" />
+  <text x="590" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Review and approval</text>
+  <text x="590" y="390" text-anchor="middle" font-size="13" fill="#334155">Component facts; platform scope</text>
+  <text x="590" y="413" text-anchor="middle" font-size="13" fill="#334155">Owner approval and required assessment</text>
+  <line x1="765" y1="408" x2="803" y2="408" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="810" y="330" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#f0fdf4" />
+  <text x="980" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Bounded public statement</text>
+  <text x="980" y="390" text-anchor="middle" font-size="13" fill="#334155">No inferred validation from UBI / TLS</text>
+  <text x="980" y="413" text-anchor="middle" font-size="13" fill="#334155">Withdraw when evidence no longer applies</text>
+  <text x="30" y="555" font-size="14" fill="#334155">Scans, SBOMs and provenance answer different questions from runtime control assessment or formal validation.</text>
+  <text x="30" y="579" font-size="14" fill="#334155">New retention, remediation and review deadlines remain Proposed: TBD.</text>
+</svg>
