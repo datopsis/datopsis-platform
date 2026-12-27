@@ -90,10 +90,11 @@ HOW-IT-WORKS also needs sequence diagrams for the normal path and a denied/refre
 Keep diagrams and prose consistent in the same PR. Diagrams must be well-formed
 XML; avoid embedded scripts, remote assets, secrets and invented performance labels.
 
-DECISIONS.md is a decision ledger, not a topology topic: link the relevant topic's
-diagram rather than duplicating it for each row. Contracts use a diagram when it
-clarifies their boundary and link that asset from the contract. A topic without a
-needed topology still uses a workflow, scope or concept diagram.
+Ledgers and contract documents also link an SVG in `docs/diagrams/`: use a
+decision lifecycle or contract-boundary diagram rather than duplicating a
+topology for each decision row. A document without a topology uses a workflow,
+scope or concept diagram. Existing missing companion links/assets are follow-up
+documentation debt; this guide does not silently exempt them from the rule.
 
 Link existing local docs relatively. Link an unmerged topic through its PR rather
 than introducing a broken relative link or requiring its text to merge first.
@@ -109,21 +110,23 @@ The status snapshot is maintained by the guide PR while the topic PRs open.
 | --- | --- | --- |
 | ARCHITECTURE | Platform design and component boundaries; all coordinators and reviewers | written — [architecture](ARCHITECTURE.md) |
 | DECISIONS | New dated owner decisions and provenance; owner and coordinators | written — [decision ledger](DECISIONS.md) |
-| README (this guide) | Navigation and documentation lifecycle; every contributor | in PR — this documentation-guide change |
+| README (this guide) | Navigation and documentation lifecycle; every contributor | in PR — [#8](https://github.com/datopsis/datopsis-platform/pull/8) |
 | HIGH-AVAILABILITY | Failure envelopes, durability, recovery and rotation; operators and component coordinators | in PR — [#5](https://github.com/datopsis/datopsis-platform/pull/5) |
 | ENGINE-TOPOLOGY | Runtime coordinator/workers and enforcement boundaries; engine/authz reviewers | in PR — [#6](https://github.com/datopsis/datopsis-platform/pull/6) |
 | MULTI-SITE | Ownership, replication, partitions and residency; platform/storage operators | in PR — [#7](https://github.com/datopsis/datopsis-platform/pull/7) |
-| SECURITY-CONFIGURATION | Crypto profiles, internal PKI, rotation, zones and allowed flows; security and deployment reviewers | planned |
-| UPGRADES | Contract compatibility, upgrade order and rollback; release operators | planned |
-| HOW-IT-WORKS | End-to-end query and denial walkthroughs with sequence diagrams; users and new contributors | planned |
-| THREAT-MODEL | Assets, trust boundaries and attacker cases linked to adversarial suites; security reviewers | planned |
-| DATA-GOVERNANCE | Tags, classification, restrict-first activation and G1/G2; data/platform owners | planned |
-| QUALIFICATION | C1-C8, T-series, Phase D, conformance and native architecture evidence; release reviewers | planned |
-| SUPPORT-MATRIX | Supported, unsupported and evaluation combinations; users and support/release owners | planned |
-| COMPLIANCE-POSTURE | Bounded claims, evidence and nonclaims including FIPS/STIG; security and procurement reviewers | planned |
-| OPERATIONS | OpenTelemetry, audit export, alerting and runbooks; operators/on-call staff | planned |
-| GLOSSARY | Shared terms and distinctions; every reader | planned |
-| DEPLOYMENT-PROFILES | Profile sizing and inventory-gated targets; deployment owners | planned — Proposed numbers await J0 |
+| SECURITY-CONFIGURATION | Crypto profiles, internal PKI, rotation, zones and allowed flows; security and deployment reviewers | in PR — [#9](https://github.com/datopsis/datopsis-platform/pull/9) |
+| UPGRADES | Contract compatibility, upgrade order and rollback; release operators | in PR — [#10](https://github.com/datopsis/datopsis-platform/pull/10) |
+| HOW-IT-WORKS | End-to-end query and denial walkthroughs with sequence diagrams; users and new contributors | in PR — [#11](https://github.com/datopsis/datopsis-platform/pull/11) |
+| THREAT-MODEL | Assets, trust boundaries and attacker cases linked to adversarial suites; security reviewers | in PR — [#12](https://github.com/datopsis/datopsis-platform/pull/12) |
+| DATA-GOVERNANCE | Tags, classification, restrict-first activation and G1/G2; data/platform owners | in PR — [#13](https://github.com/datopsis/datopsis-platform/pull/13) |
+| QUALIFICATION | C1-C8, T-series, Phase D, conformance and native architecture evidence; release reviewers | in PR — [#14](https://github.com/datopsis/datopsis-platform/pull/14) |
+| SUPPORT-MATRIX | Supported, unsupported and evaluation combinations; users and support/release owners | in PR — [#15](https://github.com/datopsis/datopsis-platform/pull/15) |
+| COMPLIANCE-POSTURE | Bounded claims, evidence and nonclaims including FIPS/STIG; security and procurement reviewers | in PR — [#16](https://github.com/datopsis/datopsis-platform/pull/16) |
+| OPERATIONS | OpenTelemetry, audit export, alerting and runbooks; operators/on-call staff | in PR — [#17](https://github.com/datopsis/datopsis-platform/pull/17) |
+| GLOSSARY | Shared terms and distinctions; every reader | in PR — [#18](https://github.com/datopsis/datopsis-platform/pull/18) |
+| DEPLOYMENT-PROFILES | Profile sizing and inventory-gated targets; deployment owners | in PR — [#19](https://github.com/datopsis/datopsis-platform/pull/19) — Proposed numbers await J0 |
+| contracts/decision-api/v1 | Typed decisions and obligations; authz/catalog/engine implementers | in PR — [#3](https://github.com/datopsis/datopsis-platform/pull/3) |
+| contracts/audit-event/v1 | Shared audit event semantics and delivery; producers and operators | in PR — [#3](https://github.com/datopsis/datopsis-platform/pull/3) |
 | BACKUP-RESTORE | Reproducible full-platform restore and consistency checkpoints; operators | planned — suggested follow-up, expand beyond HA overview |
 | INCIDENT-RESPONSE | Revocation, containment, evidence preservation and recovery; security/on-call owners | planned — suggested follow-up |
 | CONTRACT-COMPATIBILITY | Exact contract/implementation pin matrix and migration evidence; component coordinators | planned — suggested follow-up, complements UPGRADES |
