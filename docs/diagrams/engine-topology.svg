@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Proposed: engine runtime topology</title>
+  <desc id="desc">Engine processes, not Cloudroom agents. Distributed execution requires a separately qualified contract. Worker counts, host sizes, resource limits, leases and latency budgets are Proposed: TBD from J0. Coordinator failover admits fresh authorized sessions; transparent running-query migration is not promised. A compromised worker can bypass software row filters within its table-key scope: workers remain trusted code.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#475569" />
+    </marker>
+  </defs>
+  <rect width="1160" height="760" fill="#ffffff" />
+  <text x="36" y="40" font-size="24" font-weight="700" fill="#0f172a">Proposed: engine runtime topology</text>
+  <text x="36" y="68" font-size="14" fill="#475569">Engine processes, not Cloudroom agents. Distributed execution requires a separately qualified contract.</text>
+  <rect x="40" y="115" width="290" height="110" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+  <text x="185.0" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Clients / ingress</text>
+  <text x="185.0" y="170" text-anchor="middle" font-size="13" fill="#334155">Arrow Flight SQL + bounded HTTP</text>
+  <text x="185.0" y="191" text-anchor="middle" font-size="13" fill="#334155">User tokens stop at coordinator</text>
+  <rect x="400" y="115" width="320" height="145" rx="12" fill="#eef2ff" stroke="#64748b" stroke-width="2" />
+  <text x="560.0" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Query coordinator</text>
+  <text x="560.0" y="170" text-anchor="middle" font-size="13" fill="#334155">Sessions, planning, admission, authz</text>
+  <text x="560.0" y="191" text-anchor="middle" font-size="13" fill="#334155">Query / table / snapshot bindings</text>
+  <text x="560.0" y="212" text-anchor="middle" font-size="13" fill="#334155">Refresh, cancellation, result delivery</text>
+  <rect x="790" y="115" width="330" height="145" rx="12" fill="#fef2f2" stroke="#64748b" stroke-width="2" />
+  <text x="955.0" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Authorization and catalog</text>
+  <text x="955.0" y="170" text-anchor="middle" font-size="13" fill="#334155">Typed decisions; stable table IDs</text>
+  <text x="955.0" y="191" text-anchor="middle" font-size="13" fill="#334155">Catalog independently checks authz</text>
+  <text x="955.0" y="212" text-anchor="middle" font-size="13" fill="#334155">Per-query scoped keys via coordinator</text>
+  <rect x="80" y="375" width="440" height="145" rx="12" fill="#f0fdf4" stroke="#64748b" stroke-width="2" />
+  <text x="300.0" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Executor / worker pool</text>
+  <text x="300.0" y="430" text-anchor="middle" font-size="13" fill="#334155">No user tokens; coordinator mTLS</text>
+  <text x="300.0" y="451" text-anchor="middle" font-size="13" fill="#334155">Typed obligations enforced at every scan</text>
+  <text x="300.0" y="472" text-anchor="middle" font-size="13" fill="#334155">Bounded CPU, memory, spill and expiry</text>
+  <rect x="640" y="375" width="440" height="145" rx="12" fill="#ecfeff" stroke="#64748b" stroke-width="2" />
+  <text x="860.0" y="405" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">SeaweedFS and Iceberg data</text>
+  <text x="860.0" y="430" text-anchor="middle" font-size="13" fill="#334155">Only query/table-scoped expiring keys</text>
+  <text x="860.0" y="451" text-anchor="middle" font-size="13" fill="#334155">No catalog vendor or STS signing secrets</text>
+  <text x="860.0" y="472" text-anchor="middle" font-size="13" fill="#334155">No broad fallback credentials</text>
+  <line x1="330" y1="170" x2="395" y2="170" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="720" y1="170" x2="785" y2="170" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="500" y1="260" x2="300" y2="370" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="408.0" y="307.0" font-size="12" fill="#334155">mTLS dispatch</text>
+  <line x1="520" y1="450" x2="635" y2="450" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="585.5" y="442.0" font-size="12" fill="#334155">scoped S3</text>
+  <line x1="240" y1="375" x2="480" y2="265" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="368.0" y="312.0" font-size="12" fill="#334155">results / status</text>
+  <text x="36" y="666" font-size="14" fill="#334155">Worker counts, host sizes, resource limits, leases and latency budgets are Proposed: TBD from J0.</text>
+  <text x="36" y="689" font-size="14" fill="#334155">Coordinator failover admits fresh authorized sessions; transparent running-query migration is not promised.</text>
+  <text x="36" y="712" font-size="14" fill="#334155">A compromised worker can bypass software row filters within its table-key scope: workers remain trusted code.</text>
+</svg>
