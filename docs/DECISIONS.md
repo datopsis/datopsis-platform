@@ -15,9 +15,8 @@ for the design, component map, contracts and roadmap.
 | P4 | 2026-12-26 | Owner | Accepted | **Architecture home.** The new public datopsis-platform repo holds architecture, cross-component contract specifications, platform roadmap and new platform decisions. Old decisions stay in [lakehouse-integration](https://github.com/datopsis/lakehouse-integration/blob/main/docs/DECISIONS.md), linked here and never moved. |
 | P5 | 2026-12-26 | Owner | Accepted | **Create datopsis-catalog now.** Create a dedicated repo for our Rust Iceberg REST catalog, as described in [architecture section 4.3](ARCHITECTURE.md#43-datopsis-catalog-our-iceberg-rest-catalog-new). |
 | P6 | 2026-12-26 | Owner | Accepted | **lakekeeper-authz is NOT a product.** Lakekeeper compiled with our Cedar adapter is only a test artifact used by the acceptance suites until datopsis-catalog passes the same tests, then it is deleted. Future Lakekeeper support is via standard Iceberg REST only, with no custom build. Asking Lakekeeper upstream to accept an external decision service is deferred until customers ask for it. This supersedes the same-day upstream-only rule for quick-xml. See [datopsis-authz PR #25](https://github.com/datopsis/datopsis-authz/pull/25), `docs/decisions/2026-12-26-lakekeeper-authz-not-a-product.md`. |
+| P7 | 2026-12-26 | Owner | Accepted | **Decision API v1 shape.** AuthZEN-style single and batch evaluations; fail closed; resources by UUID and columns by Iceberg field ID; typed, must-understand obligations; additive-only changes within v1, breaking changes as v2. Cache caps, the hash-mask key and audit details remain open questions in [contract PR #3](https://github.com/datopsis/datopsis-platform/pull/3). See [architecture section 8](ARCHITECTURE.md#8-decisions-for-the-owner). |
 
 ## Pending owner decisions
 
-| Topic | Status | Proposal |
-| --- | --- | --- |
-| Decision API v1 shape | Pending | AuthZEN-style, typed obligations and a versioned contract from v1; see [architecture section 5](ARCHITECTURE.md#5-contracts-between-components). |
+None at the moment. Contract-level questions are listed in each contract PR.
