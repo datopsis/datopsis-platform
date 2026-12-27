@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Proposed: multi-site ownership and edge reads</title>
+  <desc id="desc">Default proposal: fail closed with no offline grace. Locality does not grant offline authorization. Home to read site: ordered policy / identity evidence and complete snapshots; read site forwards writes home. Active/active reads does not mean multi-writer catalog or policies. Residency gates replication and compute. Site-loss zero-loss claims require synchronous database and object durability; WAN replication is unqualified.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#475569" />
+    </marker>
+  </defs>
+  <rect width="1160" height="760" fill="#ffffff" />
+  <text x="36" y="40" font-size="24" font-weight="700" fill="#0f172a">Proposed: multi-site ownership and edge reads</text>
+  <text x="36" y="68" font-size="14" fill="#475569">Default proposal: fail closed with no offline grace. Locality does not grant offline authorization.</text>
+  <rect x="40" y="115" width="500" height="200" rx="12" fill="#eef2ff" stroke="#64748b" stroke-width="2" />
+  <text x="290.0" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Home site: authoritative writer</text>
+  <text x="290.0" y="170" text-anchor="middle" font-size="13" fill="#334155">Catalog commit owner per warehouse (Proposed)</text>
+  <text x="290.0" y="191" text-anchor="middle" font-size="13" fill="#334155">Policy authority, identity, broker and STS</text>
+  <text x="290.0" y="212" text-anchor="middle" font-size="13" fill="#334155">Durable PostgreSQL + referenced object storage</text>
+  <text x="290.0" y="233" text-anchor="middle" font-size="13" fill="#334155">Fence old writer before any promotion</text>
+  <rect x="620" y="115" width="500" height="200" rx="12" fill="#f0fdf4" stroke="#64748b" stroke-width="2" />
+  <text x="870.0" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Read / edge site: Proposed</text>
+  <text x="870.0" y="170" text-anchor="middle" font-size="13" fill="#334155">Read-only policy replica + freshness evidence</text>
+  <text x="870.0" y="191" text-anchor="middle" font-size="13" fill="#334155">Local coordinator, workers, broker and STS path</text>
+  <text x="870.0" y="212" text-anchor="middle" font-size="13" fill="#334155">Only complete authorized resident snapshots</text>
+  <text x="870.0" y="233" text-anchor="middle" font-size="13" fill="#334155">Local durable audit; deny stale evidence</text>
+  <rect x="40" y="435" width="500" height="145" rx="12" fill="#ecfeff" stroke="#64748b" stroke-width="2" />
+  <text x="290.0" y="465" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Passive recovery site: Proposed</text>
+  <text x="290.0" y="490" text-anchor="middle" font-size="13" fill="#334155">Consistent policy, ledger, metadata and objects</text>
+  <text x="290.0" y="511" text-anchor="middle" font-size="13" fill="#334155">No automatic promotion on WAN timeout</text>
+  <text x="290.0" y="532" text-anchor="middle" font-size="13" fill="#334155">Async recovery permits only an explicit loss budget</text>
+  <rect x="620" y="435" width="500" height="145" rx="12" fill="#fffbeb" stroke="#64748b" stroke-width="2" />
+  <text x="870.0" y="465" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Partition boundary</text>
+  <text x="870.0" y="490" text-anchor="middle" font-size="13" fill="#334155">Local JWT validation is not live group freshness</text>
+  <text x="870.0" y="511" text-anchor="middle" font-size="13" fill="#334155">No positive grace without owner approval</text>
+  <text x="870.0" y="532" text-anchor="middle" font-size="13" fill="#334155">Remote-only key refresh stops during partition</text>
+  <line x1="540" y1="165" x2="615" y2="165" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="620" y1="265" x2="545" y2="265" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="290" y1="315" x2="290" y2="430" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="298.0" y="364.5" font-size="12" fill="#334155">replicate / restore</text>
+  <line x1="870" y1="315" x2="870" y2="430" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="878.0" y="364.5" font-size="12" fill="#334155">freshness gate</text>
+  <text x="36" y="666" font-size="14" fill="#334155">Home to read site: ordered policy / identity evidence and complete snapshots; read site forwards writes home.</text>
+  <text x="36" y="689" font-size="14" fill="#334155">Active/active reads does not mean multi-writer catalog or policies. Residency gates replication and compute.</text>
+  <text x="36" y="712" font-size="14" fill="#334155">Site-loss zero-loss claims require synchronous database and object durability; WAN replication is unqualified.</text>
+</svg>
