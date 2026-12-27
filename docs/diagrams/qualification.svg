@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="650" viewBox="0 0 1180 650" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Proposed: qualification from pins to bounded claims</title>
+  <desc id="description">A pass proves its assertions in its exact fixture; it is not blanket support or compliance. New thresholds, repetition counts, soak lengths and recovery targets remain Proposed: TBD. Repository lint/test green is documentation validation, not platform qualification.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#64748b" />
+    </marker>
+  </defs>
+  <rect width="1180" height="650" fill="white" />
+  <text x="30" y="42" font-size="24" font-weight="700" fill="#0f172a">Proposed: qualification from pins to bounded claims</text>
+  <text x="30" y="72" font-size="14" fill="#475569">A pass proves its assertions in its exact fixture; it is not blanket support or compliance.</text>
+  <rect x="30" y="115" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#eef2ff" />
+  <text x="200" y="147" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Freeze candidate</text>
+  <text x="200" y="175" text-anchor="middle" font-size="13" fill="#334155">Images, contracts, profiles and schema</text>
+  <text x="200" y="198" text-anchor="middle" font-size="13" fill="#334155">Host, runtime and native architecture</text>
+  <line x1="375" y1="193" x2="413" y2="193" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="420" y="115" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#ecfeff" />
+  <text x="590" y="147" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Run applicable suites</text>
+  <text x="590" y="175" text-anchor="middle" font-size="13" fill="#334155">C1-C8, T-series and Phase D</text>
+  <text x="590" y="198" text-anchor="middle" font-size="13" fill="#334155">Conformance and adversarial cases</text>
+  <line x1="765" y1="193" x2="803" y2="193" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="810" y="115" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#f0fdf4" />
+  <text x="980" y="147" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Exercise actual failure scope</text>
+  <text x="980" y="175" text-anchor="middle" font-size="13" fill="#334155">Process is not host / site loss</text>
+  <text x="980" y="198" text-anchor="middle" font-size="13" fill="#334155">Restore policy, objects, ledger and audit</text>
+  <rect x="30" y="330" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#eef2ff" />
+  <text x="200" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Record every outcome</text>
+  <text x="200" y="390" text-anchor="middle" font-size="13" fill="#334155">Pass, fail, skip and not-run</text>
+  <text x="200" y="413" text-anchor="middle" font-size="13" fill="#334155">Immutable links and measured residuals</text>
+  <line x1="375" y1="408" x2="413" y2="408" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="420" y="330" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#ecfeff" />
+  <text x="590" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Review the claim</text>
+  <text x="590" y="390" text-anchor="middle" font-size="13" fill="#334155">Affected coordinators and owner</text>
+  <text x="590" y="413" text-anchor="middle" font-size="13" fill="#334155">No evidence transferred by assumption</text>
+  <line x1="765" y1="408" x2="803" y2="408" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="810" y="330" width="340" height="155" rx="12" stroke="#64748b" stroke-width="2" fill="#f0fdf4" />
+  <text x="980" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Publish bounded support</text>
+  <text x="980" y="390" text-anchor="middle" font-size="13" fill="#334155">Exact combination and limitations</text>
+  <text x="980" y="413" text-anchor="middle" font-size="13" fill="#334155">Requalify affected changes</text>
+  <text x="30" y="555" font-size="14" fill="#334155">New thresholds, repetition counts, soak lengths and recovery targets remain Proposed: TBD.</text>
+  <text x="30" y="579" font-size="14" fill="#334155">Repository lint/test green is documentation validation, not platform qualification.</text>
+</svg>
