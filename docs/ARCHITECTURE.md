@@ -248,7 +248,13 @@ planned and starts against the same contracts.
 
 1. DECIDED 2026-12-26: principle and component map accepted.
 2. DECIDED 2026-12-26: create `datopsis-catalog` as a new repo now.
-3. Drop `lakekeeper-authz` as a product: kept as an evaluation artifact only, never
-   shipped, so its advisories stop blocking our work. PR #24 then lands without it.
+3. DECIDED 2026-12-26: `lakekeeper-authz` (Lakekeeper compiled with our Cedar adapter)
+   is NOT a product. It is a test artifact used by the acceptance suites until
+   `datopsis-catalog` passes the same tests, then it is deleted. Future Lakekeeper
+   support is via standard Iceberg REST only, with no custom build. Asking Lakekeeper
+   upstream to accept an external decision service is deferred until customers ask
+   for it. This supersedes the same-day upstream-only rule for quick-xml. See
+   [datopsis-authz PR #25](https://github.com/datopsis/datopsis-authz/pull/25)
+   (`docs/decisions/2026-12-26-lakekeeper-authz-not-a-product.md`).
 4. Decision API: AuthZEN-shaped, typed obligations, versioned from v1?
 5. DECIDED 2026-12-26: this document lives in the new public repo `datopsis-platform`.
