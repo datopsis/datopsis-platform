@@ -256,5 +256,7 @@ planned and starts against the same contracts.
    for it. This supersedes the same-day upstream-only rule for quick-xml. See
    [datopsis-authz PR #25](https://github.com/datopsis/datopsis-authz/pull/25)
    (`docs/decisions/2026-12-26-lakekeeper-authz-not-a-product.md`).
-4. Decision API: AuthZEN-shaped, typed obligations, versioned from v1?
+4. DECIDED 2026-12-26: Decision API v1 is AuthZEN-style (single and batch), fail closed,
+   UUID and field-ID references, typed must-understand obligations, additive-only v1 and
+   breaking changes as v2 (DECISIONS.md P7).
 5. DECIDED 2026-12-26: this document lives in the new public repo `datopsis-platform`.
