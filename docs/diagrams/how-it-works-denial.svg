@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="607" viewBox="0 0 1240 607" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Proposed target: refresh denial and residual keys</title>
+  <desc id="description">Proposed target flow. Refresh request with validated identity Fresh authorization for issuance Current membership check Removed group or unavailable authority Deny; audit outcome No new key; cancel work requiring refresh Copied old key may remain valid until expiry</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#475569" />
+    </marker>
+  </defs>
+  <rect width="1240" height="607" fill="white" />
+  <text x="25" y="35" font-size="23" font-weight="700">Proposed target: refresh denial and residual keys</text>
+  <rect x="15.0" y="65" width="150" height="44" rx="8" fill="#eef2ff" stroke="#64748b" />
+  <text x="90.0" y="92" text-anchor="middle" font-size="13">Coordinator</text>
+  <line x1="90.0" y1="110" x2="90.0" y2="511" stroke="#94a3b8" stroke-dasharray="5 5" />
+  <rect x="280.0" y="65" width="150" height="44" rx="8" fill="#eef2ff" stroke="#64748b" />
+  <text x="355.0" y="92" text-anchor="middle" font-size="13">Catalog</text>
+  <line x1="355.0" y1="110" x2="355.0" y2="511" stroke="#94a3b8" stroke-dasharray="5 5" />
+  <rect x="545.0" y="65" width="150" height="44" rx="8" fill="#eef2ff" stroke="#64748b" />
+  <text x="620.0" y="92" text-anchor="middle" font-size="13">Authz</text>
+  <line x1="620.0" y1="110" x2="620.0" y2="511" stroke="#94a3b8" stroke-dasharray="5 5" />
+  <rect x="810.0" y="65" width="150" height="44" rx="8" fill="#eef2ff" stroke="#64748b" />
+  <text x="885.0" y="92" text-anchor="middle" font-size="13">Identity</text>
+  <line x1="885.0" y1="110" x2="885.0" y2="511" stroke="#94a3b8" stroke-dasharray="5 5" />
+  <rect x="1075.0" y="65" width="150" height="44" rx="8" fill="#eef2ff" stroke="#64748b" />
+  <text x="1150.0" y="92" text-anchor="middle" font-size="13">Storage</text>
+  <line x1="1150.0" y1="110" x2="1150.0" y2="511" stroke="#94a3b8" stroke-dasharray="5 5" />
+  <line x1="90.0" y1="152" x2="355.0" y2="152" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="222.5" y="143" text-anchor="middle" font-size="12">Refresh request with validated identity</text>
+  <line x1="355.0" y1="205" x2="620.0" y2="205" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="487.5" y="196" text-anchor="middle" font-size="12">Fresh authorization for issuance</text>
+  <line x1="620.0" y1="258" x2="885.0" y2="258" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="752.5" y="249" text-anchor="middle" font-size="12">Current membership check</text>
+  <line x1="885.0" y1="311" x2="620.0" y2="311" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="752.5" y="302" text-anchor="middle" font-size="12">Removed group or unavailable authority</text>
+  <line x1="620.0" y1="364" x2="355.0" y2="364" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="487.5" y="355" text-anchor="middle" font-size="12">Deny; audit outcome</text>
+  <line x1="355.0" y1="417" x2="90.0" y2="417" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="222.5" y="408" text-anchor="middle" font-size="12">No new key; cancel work requiring refresh</text>
+  <line x1="90.0" y1="470" x2="1150.0" y2="470" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="620.0" y="461" text-anchor="middle" font-size="12">Copied old key may remain valid until expiry</text>
+  <text x="25" y="554" font-size="13">Failure to authorize or write required durable audit prevents new issuance.</text>
+  <text x="25" y="577" font-size="13">Service denial is not instantaneous revocation of an outstanding storage credential.</text>
+</svg>
