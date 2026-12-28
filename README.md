@@ -5,6 +5,7 @@ This public Apache-2.0 repository holds architecture, cross-component contract
 specifications (Decision API and audit schema), the platform roadmap, and new
 platform decisions.
 
+- [Documentation guide and topic roadmap](docs/README.md)
 - [Platform architecture and roadmap](docs/ARCHITECTURE.md)
 - [Platform decisions](docs/DECISIONS.md)
 - [Repository and contract-change rules](AGENTS.md)
